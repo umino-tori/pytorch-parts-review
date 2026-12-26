@@ -1,8 +1,13 @@
 # 部品1: ノルムとは
 
+図:parts_01_norm.png
 ![図:parts_01_norm.png](parts_01_norm.png)
 
-![図:parts_01_norm_ussege.pnt](parts_01_norm_usege.png)
+図:parts_01_norm_usage.png
+![図:parts_01_norm_usage.png](parts_01_norm_usage.png)
+
+
+
 
 実行ログ (parts_01_norm_p01_norm.txt)
 
