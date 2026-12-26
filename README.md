@@ -7,5 +7,5 @@ AMD ROCm 環境（Radeon RX 9060 XT）で実行し、ログと図で数字を確
 
 ## 部品一覧
 
-- 部品1: ノルム
+- [部品1: ノルム](parts-01-norm/)
 - [部品2: 内積とコサイン類似度](parts-02-dot-product/)
